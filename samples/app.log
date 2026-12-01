@@ -1,0 +1,8 @@
+2026-12-01 01:00:02 INFO backup: nightly job started
+2026-12-01 01:04:55 WARNING backup: share \\fs01\backups is 91% full
+2026-12-01 06:30:11 ERROR payroll-api: database connection timed out
+2026-12-01 06:31:11 ERROR payroll-api: database connection timed out
+2026-12-01 06:32:11 ERROR payroll-api: database connection timed out
+2026-12-01 09:12:40 CRITICAL print-spooler: service stopped unexpectedly
+2026-12-01 10:05:19 WARNING vpn: certificate expires in 14 days
+2026-12-01 10:06:00 INFO vpn: 42 users connected

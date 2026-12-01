@@ -1,0 +1,12 @@
+Dec  1 02:11:04 web01 sshd[2101]: Failed password for invalid user admin from 203.0.113.7 port 51022 ssh2
+Dec  1 02:11:06 web01 sshd[2101]: Failed password for invalid user admin from 203.0.113.7 port 51024 ssh2
+Dec  1 02:11:09 web01 sshd[2103]: Failed password for root from 203.0.113.7 port 51030 ssh2
+Dec  1 02:11:12 web01 sshd[2103]: Failed password for root from 203.0.113.7 port 51031 ssh2
+Dec  1 02:11:15 web01 sshd[2105]: Failed password for svc_backup from 203.0.113.7 port 51040 ssh2
+Dec  1 02:11:18 web01 sshd[2105]: Failed password for svc_backup from 203.0.113.7 port 51041 ssh2
+Dec  1 02:14:02 web01 sshd[2110]: Accepted password for svc_backup from 203.0.113.7 port 51055 ssh2
+Dec  1 03:40:51 web01 sshd[2201]: Failed password for invalid user test from 198.51.100.23 port 40011 ssh2
+Dec  1 03:40:53 web01 sshd[2201]: Failed password for invalid user oracle from 198.51.100.23 port 40013 ssh2
+Dec  1 08:02:17 web01 sshd[2305]: Failed password for j.smith from 10.0.0.15 port 52211 ssh2
+Dec  1 08:02:40 web01 sshd[2306]: Accepted password for j.smith from 10.0.0.15 port 52214 ssh2
+Dec  1 09:15:00 web01 CRON[2400]: pam_unix(cron:session): session opened for user root
