@@ -20,7 +20,7 @@ Works on Windows, Linux and WSL. The tests run on both Windows and Linux in GitH
 Requires Python 3.10+.
 
 ```bash
-git clone https://github.com/<your-username>/it-workflow-automation.git
+git clone https://github.com/TariqRiyaz/it-workflow-automation.git
 cd it-workflow-automation
 pip install -r requirements.txt
 
